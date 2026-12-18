@@ -1,4 +1,4 @@
-# Mobile Banking Early Warning System
+# MECE-Driven Mobile Banking Failure Prediction and Model Validation
 ### Predicting Digital Account Opening Failures using MECE-Based Model Validation
 
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
